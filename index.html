@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Digital Garden — Grow a Greener Future</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="cg-root" class="cg-root">
+
+    <!-- ===================== NAVBAR ===================== -->
+    <div class="cg-navbar">
+      <div class="cg-navbar-inner">
+        <button id="cg-logo-btn" class="cg-logo-btn cg-h">
+          <span class="cg-bounce" style="font-size:22px;">🌱</span> Digital Garden
+        </button>
+        <div class="cg-hide-mobile cg-nav-links" id="cg-nav-links"></div>
+        <div class="cg-nav-right">
+          <button class="cg-pill cg-hide-mobile" id="cg-seeds-pill">🌰 5</button>
+          <div class="cg-notif-wrap" id="cg-notif-wrap">
+            <button class="cg-btn cg-btn-ghost cg-icon-hover cg-round-btn" id="cg-notif-btn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+              <span id="cg-notif-badge" class="cg-notif-badge" style="display:none;"></span>
+            </button>
+            <div id="cg-notif-panel" class="cg-card cg-pop cg-notif-panel" style="display:none;"></div>
+          </div>
+          <button class="cg-btn cg-btn-ghost cg-icon-hover cg-round-btn" id="cg-dark-btn"></button>
+          <button class="cg-btn cg-btn-ghost cg-icon-hover cg-round-btn" id="cg-profile-btn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </button>
+          <button class="cg-btn cg-btn-ghost cg-round-btn" id="cg-mobile-toggle">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="cg-mobile-menu" class="cg-mobile-menu" style="display:none;"></div>
+    </div>
+
+    <!-- ===================== DEMO BANNER ===================== -->
+    <div id="cg-demo-banner" class="cg-demo-banner" style="display:none;">
+      Viewing demo data — log a real action to start your own garden.
+      <button id="cg-exit-demo" class="cg-exit-demo-btn">Exit demo</button>
+    </div>
+
+    <!-- ===================== PAGE CONTAINER ===================== -->
+    <div id="cg-page"></div>
+
+    <!-- ===================== FOOTER ===================== -->
+    <div class="cg-footer-wrap">
+      <div class="cg-footer-inner">
+        <div style="max-width:360px;">
+          <div class="cg-h cg-footer-brand">🌱 Digital Garden</div>
+          <p class="cg-footer-desc">A small daily habit, visualized as a living garden. No account required — just open it and start growing.</p>
+        </div>
+        <div style="display:flex; gap:40px;">
+          <div>
+            <div class="cg-footer-heading">Product</div>
+            <div id="cg-footer-links"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== TOASTS ===================== -->
+    <div id="cg-toasts" class="cg-toasts"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
